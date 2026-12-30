@@ -1,9 +1,18 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "ayball-ir",
+  "main": "./worker.js",
   "compatibility_date": "2026-12-30",
   "assets": {
     "directory": "./dist",
+    "binding": "ASSETS",
     "not_found_handling": "single-page-application"
-  }
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "ayball-db",
+      "database_id": "5ee7ad35-4199-4089-a0f8-fec9fb3fab62"
+    }
+  ]
 }

@@ -1,0 +1,9 @@
+{
+  "appId": "com.ayball.news",
+  "appName": "AYBALL",
+  "webDir": "dist",
+  "server": {
+    "url": "https://ayball-ir.meysam1387mg.workers.dev",
+    "cleartext": false
+  }
+}

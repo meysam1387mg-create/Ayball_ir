@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">AYBALL</string>
+    <string name="title_activity_main">AYBALL</string>
+    <string name="package_name">com.ayball.news</string>
+    <string name="custom_url_scheme">com.ayball.news</string>
+</resources>
